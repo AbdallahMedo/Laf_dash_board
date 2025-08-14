@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "227453171608",
+    "firebase_url": "https://laminar-air-flow-57189-default-rtdb.firebaseio.com",
+    "project_id": "laminar-air-flow-57189",
+    "storage_bucket": "laminar-air-flow-57189.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:227453171608:android:bc5f834907dc84f4f29ded",
+        "android_client_info": {
+          "package_name": "com.example.chem_tech_dash_board"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZbSuTLxnf2Td-s9Bm7Xza6Mtv-1an7rc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:227453171608:android:44c9daa81c23ccbff29ded",
+        "android_client_info": {
+          "package_name": "com.example.laminar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZbSuTLxnf2Td-s9Bm7Xza6Mtv-1an7rc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
